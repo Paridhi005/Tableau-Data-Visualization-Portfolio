@@ -2,16 +2,13 @@
 
 This section contains practical exercises covering the foundational concepts and features of Tableau.
 
-## Topics Covered
+## Workbooks
 
-- Introduction to Tableau
-- Data Visualization Basics
-- Hierarchies
-- Custom Groups
-- Multi-dimensional Data
-- Combined Fields
-- Calculated Fields
-- Sets
+| Workbook | Concepts Covered |
+|---|---|
+| `Tableau_Visualization_Basics.twbx` | Tableau visualization fundamentals |
+| `Hierarchies_and_Custom_Groups.twbx` | Hierarchies and custom groups |
+| `Calculated_Fields_and_Sets.twbx` | Multi-dimensional data, combined fields, calculated fields, and sets |
 
 ## Objective
 
