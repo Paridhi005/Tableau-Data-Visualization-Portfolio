@@ -24,8 +24,9 @@ This repository showcases my hands-on learning and practical application of Tabl
 - Data Hierarchies and Custom Groups
 - Sets and Combined Fields
 - Geographical Maps
-- Data Joining
+- Data Joining Techniques
 - Data Storytelling
+- Data Connections and Extracts
 
 ## Tableau Public
 
@@ -33,9 +34,10 @@ Explore my published visualizations and dashboards:
 
 [Visit My Tableau Public Profile](https://public.tableau.com/app/profile/paridhi005/vizzes)
 
-**Published Visualizations:**
-- Rental Analysis
-- Happiness Index
+### Published Visualizations
+
+1. **Rental Analysis** – Interactive visualizations exploring rental-related data.
+2. **Happiness Index** – A Tableau story exploring happiness scores across regions.
 
 ## Certifications
 
