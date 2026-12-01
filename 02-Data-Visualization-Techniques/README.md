@@ -2,14 +2,13 @@
 
 This section focuses on applying Tableau features to create meaningful visualizations, dashboards, and interactive data stories.
 
-## Topics Covered
+## Workbooks
 
-- Geographical Maps
-- Dashboard Development
-- Story Creation
-- Data Joining
-- Data Visualization Techniques
-- Interactive Reporting
+| Workbook | Concepts Covered |
+|---|---|
+| `Geographical_Maps.twbx` | Geographical data visualization |
+| `Dashboards_and_Stories.twbx` | Dashboard development and data storytelling |
+| `Data_Joining_Techniques.twbx` | Working with different types of data joins |
 
 ## Objective
 
